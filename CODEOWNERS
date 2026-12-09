@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @zhu399830-max
+/src/backend/database.py @zhu399830-max
+/src/backend/routers/auth.py @zhu399830-max
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @zhu399830-max
